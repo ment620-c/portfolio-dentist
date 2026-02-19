@@ -1,0 +1,360 @@
+
+/* pc */
+@media (min-width:600px){
+
+
+/******************************/
+/************* #contact_area **/
+/******************************/
+
+
+
+#contact_area{
+    margin-top: 86px;
+    margin-bottom: 5rem;
+}
+
+.contact_inner{
+    justify-content: center;
+    text-align: center;
+}
+.contact_inner h2{
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 2rem;
+}
+.contact_lead{
+    font-size: 16px;
+    margin-bottom: 3.5rem;
+}
+.contact_message{
+    font-size: 20px;
+    color: var(--accentColor);
+    margin-bottom: 1.5rem;
+}
+
+.contact_bottom {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 3rem;
+    margin-bottom: 5rem;
+  }
+
+  .contact_note {
+    text-align: left;
+    font-size: 16px;
+    line-height: 1.6;
+  }
+  
+  .btn_qa {
+    display: inline-block;
+    padding: 12px 28px;
+    background-color: #F13C68;
+    color: #fff;
+    font-weight: 700;
+    font-size: 14px;
+    border-radius: 6px;
+    text-decoration: none;
+    transition: opacity 0.3s;
+  }
+  
+  .btn_qa:hover {
+    opacity: 0.85;
+  }
+
+
+  .contact_form {
+    max-width: 720px;
+    margin: 0 auto;
+    font-size: 14px;
+  }
+  
+  .form_group {
+    margin-bottom: 2.5rem;
+  }
+  
+  .form_label {
+    font-weight: 600;
+    margin-bottom: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  
+  .required {
+    background: var(--accentColor);
+    color: #fff;
+    font-size: 11px;
+    padding: 2px 6px;
+    border-radius: 3px;
+  }
+  
+  .optional {
+    border: 1px solid var(--accentColor);
+    color: var(--accentColor);
+    font-size: 11px;
+    padding: 2px 6px;
+    border-radius: 3px;
+  }
+  
+  input[type="text"],
+  input[type="email"],
+  input[type="tel"],
+  textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 14px;
+  }
+  
+  textarea {
+    min-height: 140px;
+    resize: vertical;
+  }
+  
+  .radio_group {
+    display: flex;
+    gap: 24px;
+  }
+  
+  .radio_group label {
+    font-weight: 400;
+    cursor: pointer;
+  }
+
+  /* プライバシーエリア */
+.privacy_area {
+    border-top: 1px solid #ddd;
+    padding-top: 24px;
+  }
+  
+  .privacy_text {
+    font-size: 13px;
+    line-height: 1.7;
+    margin-bottom: 16px;
+  }
+  
+  .privacy_link {
+    color: #F13C68;
+  }
+  
+  .privacy_check {
+    font-size: 13px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+  }
+  
+  /* 送信ボタン */
+  .form_submit {
+    margin-top: 32px;
+    text-align: center;
+  }
+  
+  .btn_submit {
+    width: 100%;
+    max-width: 360px;
+    padding: 14px 0;
+    background-color: #f24b6a;
+    color: #fff;
+    font-size: 15px;
+    font-weight: 700;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: opacity 0.3s;
+  }
+  .btn_submit:hover{
+    opacity: 0.85;
+
+  }
+}
+
+
+
+
+/* mb */
+@media (max-width:600px){
+
+/******************************/
+/************* #contact_area **/
+/******************************/
+
+#contact_area{
+    margin-top: 150px;
+    margin-bottom: 5rem;
+}
+
+.contact_inner{
+    justify-content: center;
+    text-align: center;
+}
+.contact_inner h2{
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 1.25rem;
+}
+.contact_lead{
+    font-size: 16px;
+    margin-bottom: 2.5rem;
+}
+.contact_message{
+    font-size: 20px;
+    color: var(--accentColor);
+    margin-bottom: 1rem;
+}
+
+.contact_bottom {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+    margin-bottom: 5rem;
+    flex-direction: column;
+  }
+
+  .contact_note {
+    font-size: 14px;
+    line-height: 1.6;
+  }
+  
+  .btn_qa {
+    width: 100%;
+    max-width: 320px;
+    padding: 12px 28px;
+    background-color: #F13C68;
+    color: #fff;
+    font-weight: 700;
+    font-size: 14px;
+    border-radius: 6px;
+    text-decoration: none;
+    transition: opacity 0.3s;
+  }
+  
+  .btn_qa:hover {
+    opacity: 0.85;
+  }
+
+
+  .contact_form {
+    width: 80%;
+    margin: 0 auto;
+    font-size: 14px;
+  }
+  
+  .form_group {
+    margin-bottom: 2.5rem;
+  }
+  
+  .form_label {
+    font-weight: 600;
+    margin-bottom: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  
+  .required {
+    background: var(--accentColor);
+    color: #fff;
+    font-size: 11px;
+    padding: 2px 6px;
+    border-radius: 3px;
+  }
+  
+  .optional {
+    border: 1px solid var(--accentColor);
+    color: var(--accentColor);
+    font-size: 11px;
+    padding: 2px 6px;
+    border-radius: 3px;
+  }
+  
+  input[type="text"],
+  input[type="email"],
+  input[type="tel"],
+  textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 14px;
+  }
+  
+  textarea {
+    min-height: 140px;
+    resize: vertical;
+  }
+  
+  .radio_group {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+  }
+  
+  .radio_group label {
+    font-weight: 400;
+    cursor: pointer;
+  }
+
+  /* プライバシーエリア */
+.privacy_area {
+    border-top: 1px solid #ddd;
+    padding-top: 24px;
+  }
+  
+  .privacy_text {
+    font-size: 12px;
+    line-height: 1.7;
+    margin-bottom: 1.5rem;
+  }
+  
+  .privacy_link {
+    color: #F13C68;
+  }
+  
+  .privacy_check {
+    font-size: 13px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+
+  }
+  
+  /* 送信ボタン */
+  .form_submit {
+    margin-top: 4rem;
+    text-align: center;
+  }
+  
+  .btn_submit {
+    width: 100%;
+    max-width: 360px;
+    padding: 14px 0;
+    background-color: #f24b6a;
+    color: #fff;
+    font-size: 15px;
+    font-weight: 700;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: opacity 0.3s;
+  }
+  .btn_submit:hover{
+    opacity: 0.85;
+
+  }
+
+}
+
+
+
+    /* コンテンツの赤い線 */
+     /* * {
+        outline: 1px solid red !important;
+      }  */
+
